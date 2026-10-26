@@ -6,7 +6,7 @@ This Wiki provides technical information and documentation for the unofficial FN
 
 ## Documentation
 
-- **(Firmware-Versioning)** — Explanation of the APP and FPGA version numbers used by the Community MOD.
+- [**(Firmware-Versioning)**](https://github.com/ShoorupA/FNIRSI-2D15P-Community/wiki/Firmware-Versioning) — Explanation of the APP and FPGA version numbers used by the Community MOD.
 
 ## Useful Links
 
