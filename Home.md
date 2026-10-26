@@ -6,7 +6,7 @@ This Wiki provides technical information and documentation for the unofficial FN
 
 ## Documentation
 
-- **[[Firmware Versioning](https://chatgpt.com/g/g-p-6aae3eb30f448191ad31ff9b42b6a090-hobby/c/Firmware-Versioning)](Firmware-Versioning)** — Explanation of the APP and FPGA version numbers used by the Community MOD.
+- **(Firmware-Versioning)** — Explanation of the APP and FPGA version numbers used by the Community MOD.
 
 ## Useful Links
 
