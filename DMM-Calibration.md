@@ -69,8 +69,6 @@ After recovery, the Community MOD's test-lead resistance correction can be confi
 
 ## Calibration error codes
 
-These descriptions follow the [GVDA GD128PLUS calibration instructions](https://www.gvda-instrument.com/info/calibration-instructions-for-gvda-gd128plus-87249435.html). Their applicability to every 2D15P error has not yet been verified.
-
 - **Er1** — Calibration data write error, usually associated with an external hardware fault.
 - **Er2** — Calibration data was written incorrectly. Possible causes include an incorrect capacitor value at **VPP**, a wire-bonding fault, or a soldering fault.
 - **Er3** — The calibration write limit has been exhausted. The GD128PLUS instructions specify up to **16 writes per calibration stage**. The 2D15P limit is currently unknown.
