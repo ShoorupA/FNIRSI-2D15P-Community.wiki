@@ -6,6 +6,8 @@ This Wiki provides technical information and documentation for the unofficial FN
 
 ## Documentation
 
+- [**DMM Calibration**](https://github.com/ShoorupA/FNIRSI-2D15P-Community/wiki/DMM-Calibration) — Service mode, calibration controls, reference values, and resistance recovery.
+
 - [**(Firmware-Versioning)**](https://github.com/ShoorupA/FNIRSI-2D15P-Community/wiki/Firmware-Versioning) — Explanation of the APP and FPGA version numbers used by the Community MOD.
 
 ## Useful Links
