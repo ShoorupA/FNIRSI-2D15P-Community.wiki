@@ -10,8 +10,6 @@
 
 The hidden service mode allows the measurement module to run a self-test and calibrate measurement functions using external references.
 
-Calibration data is stored in the measurement module's nonvolatile memory. The number of available writes on the 2D15P is currently unknown. **Press CH2 only after connecting the reference required for the selected calibration stage.**
-
 ## Entering calibration mode
 
 1. Turn on the instrument and open **Multimeter**.
