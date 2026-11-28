@@ -71,5 +71,5 @@ After recovery, the Community MOD's test-lead resistance correction can be confi
 
 - **Er1** — Calibration data write error, usually associated with an external hardware fault.
 - **Er2** — Calibration data was written incorrectly. Possible causes include an incorrect capacitor value at **VPP**, a wire-bonding fault, or a soldering fault.
-- **Er3** — The calibration write limit has been exhausted. The GD128PLUS instructions specify up to **16 writes per calibration stage**. The 2D15P limit is currently unknown.
+- **Er3** — The calibration write limit has been exhausted. The 2D15P limit is currently unknown.
 - **ErC** — Input signal error. Check the magnitude and polarity of the applied signal.
