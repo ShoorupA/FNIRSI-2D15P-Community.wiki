@@ -5,7 +5,7 @@
 >
 > - **This guide is intended for experienced users. Incorrect calibration may render the instrument unusable.**
 > - The multimeter is calibrated at the factory. Recalibrate it only when necessary.
-> - The measurement module uses OTP (One-Time Programmable) memory. Calibration data cannot be rewritten indefinitely. The available calibration storage is limited, and the number of remaining writes is unknown. **Er3** indicates an exhausted calibration limit in the reference procedure. **ErC** indicates an input signal error and does not establish that the write limit has been reached. These error meanings still require full verification on the 2D15P.
+> - The measurement module uses OTP (One-Time Programmable) memory. Calibration data cannot be rewritten indefinitely. The available calibration storage is limited, and the number of remaining writes is unknown. **Er3** indicates an exhausted calibration limit in the reference procedure.
 > - Use the Community MOD's **CORrection** function to compensate for test-lead resistance. For resistance measurements, CORrection can also compensate for an incorrect calibration when further calibration writes are unavailable, provided the error can be corrected using its offset and multiplier adjustments. Verify the result against known resistances across the required range.
 
 The hidden service mode allows the measurement module to run a self-test and calibrate measurement functions using external references.
